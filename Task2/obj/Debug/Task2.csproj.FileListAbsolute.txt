@@ -1,0 +1,14 @@
+T:\Практическая работа №5\Task2\Task2\bin\Debug\Task2.exe.config
+T:\Практическая работа №5\Task2\Task2\bin\Debug\Task2.exe
+T:\Практическая работа №5\Task2\Task2\bin\Debug\Task2.pdb
+T:\Практическая работа №5\Task2\Task2\obj\Debug\Task2.csprojAssemblyReference.cache
+T:\Практическая работа №5\Task2\Task2\obj\Debug\Task2.csproj.CoreCompileInputs.cache
+T:\Практическая работа №5\Task2\Task2\obj\Debug\Task2.exe
+T:\Практическая работа №5\Task2\Task2\obj\Debug\Task2.pdb
+T:\МДК 01.01\Практическая работа №5 ЗаборскихОльховский\Task2\Task2\bin\Debug\Task2.exe.config
+T:\МДК 01.01\Практическая работа №5 ЗаборскихОльховский\Task2\Task2\bin\Debug\Task2.exe
+T:\МДК 01.01\Практическая работа №5 ЗаборскихОльховский\Task2\Task2\bin\Debug\Task2.pdb
+T:\МДК 01.01\Практическая работа №5 ЗаборскихОльховский\Task2\Task2\obj\Debug\Task2.csprojAssemblyReference.cache
+T:\МДК 01.01\Практическая работа №5 ЗаборскихОльховский\Task2\Task2\obj\Debug\Task2.csproj.CoreCompileInputs.cache
+T:\МДК 01.01\Практическая работа №5 ЗаборскихОльховский\Task2\Task2\obj\Debug\Task2.exe
+T:\МДК 01.01\Практическая работа №5 ЗаборскихОльховский\Task2\Task2\obj\Debug\Task2.pdb
